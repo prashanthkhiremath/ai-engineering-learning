@@ -4,6 +4,8 @@ Notes for the **Pravaha — Building RAG Applications** learning track.
 
 ## Study notes
 
+- [RAG Quick Reference](quick-reference.md) — concise revision sheet for the complete RAG flow, key concepts, retrieval, APIs and evaluation.
+
 The complete study-notes file is being added in the next commit. It covers the seven-skill course sequence and 17 learning units, with explanations, diagrams, practical examples, revision prompts, and a learning tracker.
 
 ## Course map
